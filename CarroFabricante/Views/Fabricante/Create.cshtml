@@ -1,0 +1,35 @@
+@model CarroFabricante.Models.Fabricante
+
+<h4>Novo Fabricante</h4>
+
+<div class="card white z-depth-2">
+    <div class="card-content">
+
+        <form asp-action="Create">
+
+            <div class="input-field">
+                <input asp-for="Nome" />
+                <label>Nome</label>
+            </div>
+
+            <div class="input-field">
+                <input asp-for="Endereco" />
+                <label>Endereço</label>
+            </div>
+
+            <div class="input-field">
+                <input asp-for="Telefone" />
+                <label>Telefone</label>
+            </div>
+
+            <br />
+
+            <button class="btn green waves-effect">
+                <i class="material-icons left">save</i> Salvar
+            </button>
+
+            <a asp-action="Index" class="btn grey">Voltar</a>
+
+        </form>
+    </div>
+</div>

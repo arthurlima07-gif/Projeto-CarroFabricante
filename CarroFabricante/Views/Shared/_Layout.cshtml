@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - CarroFabricante</title>
+
+    <!-- MATERIALIZE CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+
+    <!-- ICONS -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+</head>
+
+<body class="grey lighten-4">
+
+<!-- NAVBAR -->
+<nav class="blue darken-3">
+    <div class="nav-wrapper container">
+        <a href="/" class="brand-logo">AutoControl</a>
+
+        <ul class="right hide-on-med-and-down">
+            <li><a href="/Fabricante">Fabricantes</a></li>
+            <li><a href="/Carro">Carros</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- CONTEÚDO -->
+<div class="container" style="margin-top: 30px;">
+    @RenderBody()
+</div>
+
+<!-- MATERIALIZE JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+</body>
+</html>

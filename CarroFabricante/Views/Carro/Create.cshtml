@@ -1,0 +1,60 @@
+@model CarroFabricante.Models.Carro
+@using Microsoft.AspNetCore.Mvc.Rendering
+
+<h4>Novo Carro</h4>
+
+<div class="card white z-depth-2">
+    <div class="card-content">
+
+        <form asp-action="Create">
+
+            <div class="input-field">
+                <input asp-for="Nome" />
+                <label>Nome</label>
+            </div>
+
+            <div class="input-field">
+                <input asp-for="Modelo" />
+                <label>Modelo</label>
+            </div>
+
+            <div class="input-field">
+                <input asp-for="Valor" />
+                <label>Valor</label>
+            </div>
+
+            <div class="input-field">
+                <input asp-for="Cor" />
+                <label>Cor</label>
+            </div>
+
+            <div class="input-field">
+                <input asp-for="Placa" />
+                <label>Placa</label>
+            </div>
+
+            <div class="input-field">
+                <select asp-for="FabricanteId"
+                        asp-items="@(ViewData["FabricanteId"] as SelectList)">
+                </select>
+                <label>Fabricante</label>
+            </div>
+
+            <br />
+
+            <button class="btn green waves-effect">
+                <i class="material-icons left">save</i> Salvar
+            </button>
+
+            <a asp-action="Index" class="btn grey">Voltar</a>
+
+        </form>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        var elems = document.querySelectorAll('select');
+        M.FormSelect.init(elems);
+    });
+</script>

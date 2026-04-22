@@ -1,0 +1,44 @@
+@model IEnumerable<CarroFabricante.Models.Carro>
+
+<h4>🚗 Lista de Carros</h4>
+
+<a asp-action="Create" class="btn blue waves-effect waves-light">
+    <i class="material-icons left">add</i> Novo Carro
+</a>
+
+<table class="striped highlight white z-depth-1" style="margin-top:20px;">
+    <thead>
+    <tr>
+        <th>Nome</th>
+        <th>Modelo</th>
+        <th>Valor</th>
+        <th>Fabricante</th>
+        <th>Ações</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    @foreach (var item in Model)
+    {
+    <tr>
+        <td>@item.Nome</td>
+        <td>@item.Modelo</td>
+        <td>R$ @item.Valor.ToString("F2")</td>
+        <td>@item.Fabricante?.Nome</td>
+        <td>
+            <a asp-action="Edit" asp-route-id="@item.CarroId" class="btn-small orange">
+                <i class="material-icons">edit</i>
+            </a>
+
+            <a asp-action="Details" asp-route-id="@item.CarroId" class="btn-small blue">
+                <i class="material-icons">visibility</i>
+            </a>
+
+            <a asp-action="Delete" asp-route-id="@item.CarroId" class="btn-small red">
+                <i class="material-icons">delete</i>
+            </a>
+        </td>
+    </tr>
+    }
+    </tbody>
+</table>

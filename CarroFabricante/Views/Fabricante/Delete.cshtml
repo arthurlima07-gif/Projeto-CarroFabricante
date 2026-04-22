@@ -1,0 +1,21 @@
+@model CarroFabricante.Models.Fabricante
+
+<h4 class="red-text">Excluir Fabricante</h4>
+
+<div class="card white z-depth-2">
+    <div class="card-content">
+        <p>Tem certeza que deseja excluir?</p>
+
+        <p><strong>@Model.Nome</strong></p>
+
+        <form asp-action="Delete">
+            <input type="hidden" asp-for="FabricanteId" />
+
+            <button class="btn red">
+                <i class="material-icons left">delete</i> Excluir
+            </button>
+
+            <a asp-action="Index" class="btn grey">Cancelar</a>
+        </form>
+    </div>
+</div>

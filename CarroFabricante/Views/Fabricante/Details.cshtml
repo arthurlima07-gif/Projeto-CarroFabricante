@@ -1,0 +1,17 @@
+@model CarroFabricante.Models.Fabricante
+
+<h4>Detalhes do Fabricante</h4>
+
+<div class="card white z-depth-2">
+    <div class="card-content">
+
+        <p><strong>Nome:</strong> @Model.Nome</p>
+        <p><strong>Endereço:</strong> @Model.Endereco</p>
+        <p><strong>Telefone:</strong> @Model.Telefone</p>
+
+        <br />
+
+        <a asp-action="Index" class="btn grey">Voltar</a>
+
+    </div>
+</div>
